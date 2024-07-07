@@ -7,6 +7,7 @@ example : "sensor_set -s 1 -v 2" would select sensor 1 (RPM) to be used in posit
 
 Use "save_config" to save current configuration to properly restore after reboot
 
+[Gauge Style Config](https://github.com/Keith-N/KaN_Gauge_V2/wiki/Gauge-Config)
 
 [List of sensor inputs](https://github.com/Keith-N/KaN_Gauge_V2/wiki/Sensor-List)
 
