@@ -9,5 +9,7 @@ Use "save_config" to save current configuration to properly restore after reboot
 
 
 [List of sensor inputs](https://github.com/Keith-N/KaN_Gauge_V2/wiki/Sensor-List)
+
 [List of gauge data locations](https://github.com/Keith-N/KaN_Gauge_V2/wiki/Data-Locations)
+
 [List of LED configurations](https://github.com/Keith-N/KaN_Gauge_V2/wiki/LED-Config)
