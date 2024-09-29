@@ -16,5 +16,7 @@ Meter with large digits
 
 Large digits
 
-![large_text](https://github.com/user-attachments/assets/ac0c1f07-fa3d-4ebf-a122-ea3230714c39)
+![large_text](https://github.com/user-attachments/assets/ccc6fbf4-8f42-4e22-abb2-b3cac0986fad)
+
+
 
