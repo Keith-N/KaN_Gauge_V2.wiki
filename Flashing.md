@@ -26,6 +26,8 @@ Make sure that the check boxes are checked for each file or it will not flash th
 
 Connect to the gauge using a micro USB and verify that the correct COM port is selected in Flash Download Tool
 
+Press Start to flash
+
 ![image](https://github.com/user-attachments/assets/6a3dc2f2-d9d1-44a4-8faa-1a3c905d4e32)
 
 |File|Address|
