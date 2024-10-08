@@ -1,5 +1,7 @@
 # Prepare
 
+Using the Gauge and a Micro USB cable
+
 Flash using ESP32S3 Flash Download Tool
 [Found Here](https://www.espressif.com/en/support/download/other-tools)
 
@@ -20,7 +22,9 @@ Press "OK" to continue
 
 Select the listed files using the "..." button for each and type the corresponding address after the @
 
-Make sure that the check boxes are checked for each file or it will not flash that file, and that the correct COM port is selected
+Make sure that the check boxes are checked for each file or it will not flash that file, 
+
+Connect to the gauge using a micro USB and verify that the correct COM port is selected in Flash Download Tool
 
 ![image](https://github.com/user-attachments/assets/6a3dc2f2-d9d1-44a4-8faa-1a3c905d4e32)
 
