@@ -36,3 +36,11 @@ Press Start to flash
 |partitions|0x8000|
 |boot_app0|0xe000|
 |firmware|0x10000|
+
+***
+### Boot Mode
+Connecting the processor BOOT pin to ground before power up will hold the processor and make it ready to flash. This may not always be required, but should improve the reliability of flashing the gauge.
+
+The PCB has pads for a Tag Connect TC 2030 (TC2030-IDC-NL). Pin 1 is boot, and pin 6 is GND. (Any GND is okay)
+
+![image](https://github.com/user-attachments/assets/047e49dd-e317-41fa-a904-4b7e13c86f99)
